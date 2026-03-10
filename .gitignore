@@ -1,0 +1,7 @@
+*.DS_Store
+*.so
+*.o
+bin/
+.vscode/
+src/
+luaxg.lua
